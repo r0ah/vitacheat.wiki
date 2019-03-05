@@ -1,0 +1,36 @@
+Write ARM instructions.
+
+**Note**: The ARM architecture uses the Little-endian storage format.
+
+## Format ##
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/Code-Types/ARM-Write.png"></p>
+
+## Definition ##
+
+* **A**: Code-Type Identifier _(Not to be confused with A<sup>1</sup>-A<sup>8</sup>)_
+* **X**: [[Bit]]
+   * `1` - 16bit
+   * `2` - 32bit
+* **A<sup>1</sup>-A<sup>8</sup>**: Valid Memory Address
+* **B<sup>1</sup>-B<sup>8</sup>**: Value (in ARM)
+
+## Examples ##
+
+~~~~
+_V0 EXTRA MAX
+$A100 8114C8A2 0000BF00
+~~~~
+
+Write `0x00BF` to `0x8114C8A2` (16bit), default is `off`.
+
+`0x00BF` means NOP in ARM (Thumb-2 HEX).
+
+~~~~
+_V1 Branch Test
+$A200 81132EA8 EA01D709
+~~~~
+
+Write `0x75F012BE` to `0x81132EA8` (32bit), default is `on`.
+
+`0x09D701EA` means `b #0x75C24` in ARM (ARM GBD/LLBD).
