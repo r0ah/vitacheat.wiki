@@ -47,6 +47,7 @@ If FinalCheat add support for in-line note, folder, and remove the 50 limit (so 
 * <kbd>[PCSE00597](https://github.com/r0ah/vitacheat/wiki/PCSE00597)</kbd> Titan Souls
 * <kbd>[PCSE00467](https://github.com/r0ah/vitacheat/wiki/PCSE00467)</kbd> Toukiden: Kiwami
 * <kbd>[PCSE00940](https://github.com/r0ah/vitacheat/wiki/PCSE00940)</kbd> Toukiden 2
+* <kbd>[PCSA00014](https://github.com/r0ah/vitacheat/wiki/PCSA00014)</kbd> Unit 13
 * <kbd>[PCSE00051](https://github.com/r0ah/vitacheat/wiki/PCSE00051)</kbd> Urban Trial Freestyle
 * <kbd>[PCSE00244](https://github.com/r0ah/vitacheat/wiki/PCSE00244)</kbd> Valhalla Knights 3
 * <kbd>[PCSE00003](https://github.com/r0ah/vitacheat/wiki/PCSE00003)</kbd> Virtua Tennis 4: World Tour Edition
