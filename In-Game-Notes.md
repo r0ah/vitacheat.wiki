@@ -43,6 +43,7 @@ If FinalCheat add support for in-line note, folder, and remove the 50 limit (so 
 * <kbd>[PCSD00079](https://github.com/r0ah/vitacheat/wiki/PCSD00079)</kbd> Soul Sacrifice Delta (ASA/KOR)
 * <kbd>[PCSE00465](https://github.com/r0ah/vitacheat/wiki/PCSE00465)</kbd> Sword Art Online: Hollow Fragment
 * <kbd>[PCSE00903](https://github.com/r0ah/vitacheat/wiki/PCSE00903)</kbd> Sword Art Online: Hollow Realization
+* <kbd>[PCSE00786](https://github.com/r0ah/vitacheat/wiki/PCSE00786)</kbd> The Legend of Heroes: Trails of Cold Steel
 * <kbd>[PCSE00597](https://github.com/r0ah/vitacheat/wiki/PCSE00597)</kbd> Titan Souls
 * <kbd>[PCSE00467](https://github.com/r0ah/vitacheat/wiki/PCSE00467)</kbd> Toukiden: Kiwami
 * <kbd>[PCSE00940](https://github.com/r0ah/vitacheat/wiki/PCSE00940)</kbd> Toukiden 2

@@ -1,0 +1,46 @@
+# This file is used as an alternative if ux0:tai/config.txt is not found.
+# For users plugins, you must refresh taiHEN from HENkaku Settings for
+# changes to take place.
+# For kernel plugins, you must reboot for changes to take place.
+
+*KERNEL
+# henkaku.skprx is hard-coded to load and is not listed here
+ur0:tai/storagemgr.skprx
+ur0:tai/repatch.skprx
+ur0:tai/nonpdrm.skprx
+ur0:tai/reF00D.skprx
+ur0:vitacheat/vitacheat.skprx
+
+*main
+# main is a special titleid for SceShell
+ur0:tai/henkaku.suprx
+ur0:tai/pngshot.suprx
+#ur0:tai/download_enabler.suprx
+#ur0:tai/custom_warning.suprx
+
+*NPXS10015
+# this is for modifying the version string
+ur0:tai/henkaku.suprx
+
+*NPSX10016
+# this is for modifying the version string in settings widget
+ur0:tai/henkaku.suprx
+
+*PCSE00293
+ur0:tai/Final_Fantasy_X_HD.suprx
+
+*PCSA00107
+ur0:tai/Killzone.suprx
+
+*PCSA00152
+ur0:tai/Soul_Sacrifice_Delta.suprx
+
+*PCSD00001
+ur0:tai/Uncharted.suprx
+
+*PCSA00015
+ur0:tai/WipeOut_2048.suprx
+
+*PCSE00880
+ur0:tai/World_of_Final_Fantasy.suprx
+
