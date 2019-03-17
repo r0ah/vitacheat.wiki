@@ -34,6 +34,7 @@ If FinalCheat add support for in-line note, folder, and remove the 50 limit (so 
 * <kbd>[PCSG00157](https://github.com/r0ah/vitacheat/wiki/PCSG00157)</kbd> Ninja Gaiden Sigma 2 Plus
 * <kbd>[PCSG00351](https://github.com/r0ah/vitacheat/wiki/PCSG00351)</kbd> Phantasy Star Nova
 * <kbd>[PCSE00120](https://github.com/r0ah/vitacheat/wiki/PCSE00120)</kbd> Persona 4 Golden
+* <kbd>[PCSE00064](https://github.com/r0ah/vitacheat/wiki/PCSE00064)</kbd> Plants vs. Zombies
 * <kbd>[PCSE01111](https://github.com/r0ah/vitacheat/wiki/PCSE01111)</kbd> Rabi-Ribi
 * <kbd>[PCSE00273](https://github.com/r0ah/vitacheat/wiki/PCSE00273)</kbd> Rainbow Moon
 * <kbd>[PCSH00044](https://github.com/r0ah/vitacheat/wiki/PCSH00044)</kbd> Ragnarok Odyssey ACE PlayStationVita the Best
