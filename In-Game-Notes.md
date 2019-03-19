@@ -14,6 +14,7 @@ If FinalCheat add support for in-line note, folder, and remove the 50 limit (so 
 * <kbd>[PCSE01171](https://github.com/r0ah/vitacheat/wiki/PCSE00755#PCSE01171)</kbd> Digimon Story Cyber Sleuth: Hacker's Memory
 * <kbd>[PCSH10079](https://github.com/r0ah/vitacheat/wiki/PCSH10079)</kbd> Digimon Story Cyber Sleuth: Hacker's Memory - Digimon 20th Anniversary Edition (ASA/CHN)
 * <kbd>[PCSE00022](https://github.com/r0ah/vitacheat/wiki/PCSE00022)</kbd> Disgaea 3 Absence of Detention
+* <kbd>[PCSB00396](https://github.com/r0ah/vitacheat/wiki/PCSB00396)</kbd> Dragon Ball Z: Battle of Z
 * <kbd>[PCSE00912](https://github.com/r0ah/vitacheat/wiki/PCSE00912)</kbd> Dragon Quest Builders
 * <kbd>[PCSH00221](https://github.com/r0ah/vitacheat/wiki/PCSH00221)</kbd> Dragon Quest Builders
 * <kbd>[PCSE00019](https://github.com/r0ah/vitacheat/wiki/PCSE00019)</kbd> Dragon's Crown
@@ -34,6 +35,7 @@ If FinalCheat add support for in-line note, folder, and remove the 50 limit (so 
 * <kbd>[PCSG00157](https://github.com/r0ah/vitacheat/wiki/PCSG00157)</kbd> Ninja Gaiden Sigma 2 Plus
 * <kbd>[PCSG00351](https://github.com/r0ah/vitacheat/wiki/PCSG00351)</kbd> Phantasy Star Nova
 * <kbd>[PCSE00120](https://github.com/r0ah/vitacheat/wiki/PCSE00120)</kbd> Persona 4 Golden
+* <kbd>[PCSE00064](https://github.com/r0ah/vitacheat/wiki/PCSE00064)</kbd> Plants vs. Zombies
 * <kbd>[PCSE01111](https://github.com/r0ah/vitacheat/wiki/PCSE01111)</kbd> Rabi-Ribi
 * <kbd>[PCSE00273](https://github.com/r0ah/vitacheat/wiki/PCSE00273)</kbd> Rainbow Moon
 * <kbd>[PCSH00044](https://github.com/r0ah/vitacheat/wiki/PCSH00044)</kbd> Ragnarok Odyssey ACE PlayStationVita the Best
