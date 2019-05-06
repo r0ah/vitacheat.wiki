@@ -16,7 +16,7 @@ Moderate, must have experience on how to use VitaCheat.
 
 ## Requirements ##
 
-* [TempAR](http://raing3.gshi.org/files/psp/tools/pointer_searcher.zip) 
+* [TempAR](http://raing3.gshi.org/files/psp/tools/pointer_searcher.zip) or [TempAR - Vita Edition](https://github.com/Yohoki/TempAR-Vita/releases)
 
 * [VitaCheat](https://github.com/r0ah/vitacheat/raw/master/plugin/)
 
