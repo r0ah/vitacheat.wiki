@@ -22,7 +22,7 @@
 
 ## Pointer Search Tutorials ##
 
-[[Finding Pointers With TempAR Vita Edition]]
+[[Finding Pointers With TempAR - Vita Edition]]
 
 [[Finding Pointers With TempAR]]
 
