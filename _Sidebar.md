@@ -22,6 +22,8 @@
 
 ## Pointer Search Tutorials ##
 
+[[Finding Pointers With TempAR Vita Edition]]
+
 [[Finding Pointers With TempAR]]
 
 [Finding Pointers With TempAR (Video)](https://github.com/r0ah/vitacheat/wiki/Finding-Pointers-With-TempAR-(Video))
