@@ -4,6 +4,7 @@ If FinalCheat add support for in-line note, folder, and remove the 50 limit (so 
 * <kbd>[PCSB00397](https://github.com/r0ah/vitacheat/wiki/PCSB00397)</kbd> Angry Birds - Star Wars
 * <kbd>[PCSE00507](https://github.com/r0ah/vitacheat/wiki/PCSE00507)</kbd> Binding of Isaac: Rebirth, The
 * <kbd>[PCSE01262](https://github.com/r0ah/vitacheat/wiki/PCSE01262)</kbd> Bloodstained: Curse of the Moon
+* <kbd>[PCSE00383](https://github.com/r0ah/vitacheat/wiki/PCSE00383)</kbd> Borderlands 2
 * <kbd>[PCSG00687](https://github.com/r0ah/vitacheat/wiki/PCSG00687)</kbd> Caligula Effect, The
 * <kbd>[PCSE01031](https://github.com/r0ah/vitacheat/wiki/PCSE01031)</kbd> Chasm
 * <kbd>[PCSE00401](https://github.com/r0ah/vitacheat/wiki/PCSE00401)</kbd> Deception IV: Blood Ties
@@ -20,12 +21,12 @@ If FinalCheat add support for in-line note, folder, and remove the 50 limit (so 
 * <kbd>[PCSE00019](https://github.com/r0ah/vitacheat/wiki/PCSE00019)</kbd> Dragon's Crown
 * <kbd>[PCSA00156](https://github.com/r0ah/vitacheat/wiki/PCSA00156)</kbd> Fat Princess-Piece of Cake
 * <kbd>[PCSE00293](https://github.com/r0ah/vitacheat/wiki/PCSE00293)</kbd> Final Fantasy X HD Remaster
-* <kbd>[PCSE00383](https://github.com/r0ah/vitacheat/wiki/PCSE00383)</kbd> Borderlands 2
 * <kbd>[PCSH00042](https://github.com/r0ah/vitacheat/wiki/PCSH00042)</kbd> Final Fantasy X HD Remaster (Chinese/Korean Ver.)
 * <kbd>[PCSB00394](https://github.com/r0ah/vitacheat/wiki/PCSB00394)</kbd> Final Fantasy X-2 HD Remaster
 * <kbd>[PCSE00881](https://github.com/r0ah/vitacheat/wiki/PCSE00881)</kbd> Gal*Gun: Double Peace
 * <kbd>[PCSE00801](https://github.com/r0ah/vitacheat/wiki/PCSE00801)</kbd> God Eater Resurrection
 * <kbd>[PCSE00789](https://github.com/r0ah/vitacheat/wiki/PCSE00801#PCSE00789)</kbd> God Eater 2: Rage Burst
+* <kbd>[PCSE00443](https://github.com/r0ah/vitacheat/wiki/PCSE00443)</kbd> Hyperdimension Neptunia: Re;Birth1
 * <kbd>[PCSE00595](https://github.com/r0ah/vitacheat/wiki/PCSE00595)</kbd> J-STARS Victory VS+
 * <kbd>[PCSE00786](https://github.com/r0ah/vitacheat/wiki/PCSE00786)</kbd> Legend of Heroes: Trails of Cold Steel, the
 * <kbd>[PCSB00177](https://github.com/r0ah/vitacheat/wiki/PCSB00177)</kbd> Metal Gear Solid 2: Sons of Liberty - HD Edition
