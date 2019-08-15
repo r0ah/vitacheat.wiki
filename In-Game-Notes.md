@@ -30,6 +30,7 @@ If FinalCheat add support for in-line note, folder, and remove the 50 limit (so 
 * <kbd>[PCSE00595](https://github.com/r0ah/vitacheat/wiki/PCSE00595)</kbd> J-STARS Victory VS+
 * <kbd>[PCSE00786](https://github.com/r0ah/vitacheat/wiki/PCSE00786)</kbd> Legend of Heroes: Trails of Cold Steel, the
 * <kbd>[PCSB00177](https://github.com/r0ah/vitacheat/wiki/PCSB00177)</kbd> Metal Gear Solid 2: Sons of Liberty - HD Edition
+* <kbd>[PCSE00023](https://github.com/r0ah/vitacheat/wiki/PCSE00023)</kbd> Mortal Kombat
 * <kbd>[PCSG00111](https://github.com/r0ah/vitacheat/wiki/PCSG00111)</kbd> NAtURAL DOCtRINE
 * <kbd>[PCSB00097](https://github.com/r0ah/vitacheat/wiki/PCSB00097)</kbd> Ninja Gaiden Sigma Plus
 * <kbd>[PCSE00233](https://github.com/r0ah/vitacheat/wiki/PCSE00233)</kbd> Ninja Gaiden Sigma 2 Plus

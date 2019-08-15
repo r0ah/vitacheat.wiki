@@ -16,7 +16,7 @@ Moderate, must have experience on how to use VitaCheat.
 
 ## Requirements ##
 
-* [TempAR](http://raing3.gshi.org/files/psp/tools/pointer_searcher.zip) 
+* [TempAR](http://raing3.gshi.org/files/psp/tools/pointer_searcher.zip) or [TempAR - Vita Edition](https://github.com/Yohoki/TempAR-Vita/releases)
 
 * [VitaCheat](https://github.com/r0ah/vitacheat/raw/master/plugin/)
 
@@ -34,7 +34,7 @@ We need two code references and two memory dumps so you'll have to do this step 
 
 <p align="center"><img width="450" src="https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/Finding-Pointers-With-TempAR/43682637-35b7d0f8-98ad-11e8-9006-54970ee1115f.png"></p>
 
-2. Open the VitaCheat by pressing ![psvita-l](https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/PSVita-Buttons/psvita-l.png) + ![psvita-r](https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/PSVita-Buttons/psvita-r.png) + ![psvita-up](https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/PSVita-Buttons/psvita-up.png) and go to the `Go Search` menu. Select the value field and press ![psvita-square](https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/PSVita-Buttons/psvita-square.png) to switch the value type to float. Enter `270`, type `32-bit` and set the range to `0x81000000 - 0x89000000` then press the `First Search`.
+2. Open the VitaCheat by pressing ![psvita-l](https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/PSVita-Buttons/psvita-l.png) + ![psvita-right](https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/PSVita-Buttons/psvita-right.png) and go to the `Go Search` menu. Select the value field and press ![psvita-square](https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/PSVita-Buttons/psvita-square.png) to switch the value type to float. Enter `270`, type `32-bit` and set the range to `0x81000000 - 0x89000000` then press the `First Search`.
 
 > **Note**: Floating point values are always 32-bit.	
 
