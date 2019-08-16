@@ -2,6 +2,9 @@ If FinalCheat add support for in-line note, folder, and remove the 50 limit (so 
 ***	
 * <kbd>[PCSE00905](https://github.com/r0ah/vitacheat/wiki/PCSE00905)</kbd> Adventures of Mana
 * <kbd>[PCSB00397](https://github.com/r0ah/vitacheat/wiki/PCSB00397)</kbd> Angry Birds - Star Wars
+* <kbd>[PCSE00231](https://github.com/r0ah/vitacheat/wiki/PCSE00231)</kbd> Atelier Totori Plus: The Adventurer of Arland
+* <kbd>[PCSE00296](https://github.com/r0ah/vitacheat/wiki/PCSE00296)</kbd> Atelier Meruru Plus: The Apprentice of Arland
+* <kbd>[PCSE00466](https://github.com/r0ah/vitacheat/wiki/PCSE00466)</kbd> Atelier Rorona Plus: The Alchemist of Arland
 * <kbd>[PCSE00507](https://github.com/r0ah/vitacheat/wiki/PCSE00507)</kbd> Binding of Isaac: Rebirth, The
 * <kbd>[PCSE01262](https://github.com/r0ah/vitacheat/wiki/PCSE01262)</kbd> Bloodstained: Curse of the Moon
 * <kbd>[PCSE00383](https://github.com/r0ah/vitacheat/wiki/PCSE00383)</kbd> Borderlands 2
@@ -49,6 +52,7 @@ If FinalCheat add support for in-line note, folder, and remove the 50 limit (so 
 * <kbd>[PCSE00903](https://github.com/r0ah/vitacheat/wiki/PCSE00903)</kbd> Sword Art Online: Hollow Realization
 * <kbd>[PCSE00786](https://github.com/r0ah/vitacheat/wiki/PCSE00786)</kbd> The Legend of Heroes: Trails of Cold Steel
 * <kbd>[PCSE00597](https://github.com/r0ah/vitacheat/wiki/PCSE00597)</kbd> Titan Souls
+* <kbd>[PCSE00016](https://github.com/r0ah/vitacheat/wiki/PCSE00016)</kbd> Touch my Katamari
 * <kbd>[PCSE00467](https://github.com/r0ah/vitacheat/wiki/PCSE00467)</kbd> Toukiden: Kiwami
 * <kbd>[PCSE00940](https://github.com/r0ah/vitacheat/wiki/PCSE00940)</kbd> Toukiden 2
 * <kbd>[PCSA00014](https://github.com/r0ah/vitacheat/wiki/PCSA00014)</kbd> Unit 13
