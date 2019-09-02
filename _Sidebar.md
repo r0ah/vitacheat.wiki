@@ -28,6 +28,8 @@
 
 [Finding Pointers With TempAR (Video)](https://github.com/r0ah/vitacheat/wiki/Finding-Pointers-With-TempAR-(Video))
 
+[[Finding Multi-Level Pointers With TempAR - Vita Edition]]
+
 [[Finding Multi-Level Pointers With TempAR]]
 
 [[Pointer Search Tips]]
