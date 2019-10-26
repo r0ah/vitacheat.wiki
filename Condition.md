@@ -1,4 +1,4 @@
-The condition code-type checks if the specific requirement is met then execute the code. Read [Conditional (computer programming)](https://en.wikipedia.org/wiki/Conditional_(computer_programming)) for more details.
+The condition code type checks if the specific requirement is met then execute the code. Read [Conditional (computer programming)](https://en.wikipedia.org/wiki/Conditional_(computer_programming)) for more details.
 
 Currently only support static address.
 

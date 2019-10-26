@@ -1,6 +1,4 @@
-Activate cheat code based on button press.
-
-Combos `Select + Start`, `Up + Down` won't work.	
+This code type is useful when you want your code to be activated based on the button input.
 
 ## Format ##
 

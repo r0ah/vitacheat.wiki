@@ -14,15 +14,15 @@ $000x 0000xxxx 000000xx
 
 ## Pointer Write ##
 
-The pointer write doesn't use related lines, it uses [[TIE Level]].
+The pointer write doesn't use related lines, it uses [[Pointer Level]].
 
 ## Pointer MOV ##
 
-The pointer write doesn't use related lines, it uses [[TIE Level]].
+The pointer write doesn't use related lines, it uses [[Pointer Level]].
 
 ## Pointer Compression ##
 
-The pointer write doesn't use related lines, it uses [[TIE Level]].
+The pointer write doesn't use related lines, it uses [[Pointer Level]].
 
 ## Button PAD ##
 

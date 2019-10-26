@@ -8,7 +8,9 @@ Hard (tedious actually), must have experience in finding level 1 pointers.
 
 ## Requirements ##
 
-[[Finding Pointers With TempAR]]
+* [TempAR](http://raing3.gshi.org/files/psp/tools/pointer_searcher.zip) or [TempAR - Vita Edition](https://github.com/Yohoki/TempAR-Vita/releases)
+
+* [VitaCheat](https://github.com/r0ah/vitacheat/raw/master/plugin/)
 
 ## Tutorial ##
 
@@ -129,7 +131,7 @@ $3300 00000000 000F423F
 
    * **X** is the bits (8-bit/16-bit/32-bit)
 
-   * **ZZ** The tie level. In this case it's level 2 so `02`.
+   * **ZZ** The pointer level. In this case it's level 2 so `02`.
 
 * **$3300**: This the default value for the pointer write
 

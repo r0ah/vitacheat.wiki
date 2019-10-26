@@ -1,6 +1,8 @@
-This code-type increments the valid memory address and the value (optional). The main purpose of this code-type is to minimize code.
+Is an advanced code type that applies the [[Write]] several times in different places in an ordered manner.
 
-Supports increment of value.
+Type the first address is in the **B<sup>1</sup>-B<sup>8</sup>** and the desired value in **C<sup>1</sup>-C<sup>8</sup>**. To find out how far away the second address is, you can use a hex Calculator to subtract these two. Place that offset into the **E<sup>1</sup>-E<sup>8</sup>**.
+
+If you would like to have the value increased each time the code is applied, use **F<sup>1</sup>-F<sup>8</sup>** to increase it.
 
 ## Format ##
 
@@ -19,7 +21,7 @@ Supports increment of value.
 * **C<sup>1</sup>-C<sup>8</sup>**: Value
 * **D<sup>1</sup>-D<sup>4</sup>**: Number of Compression
 * **E<sup>1</sup>-E<sup>8</sup>**: Address Gap
-* **F<sup>1</sup>-F<sup>8</sup>**: Value Gap (This increments the C<sup>1</sup>-C<sup>8</sup>) (Optional)
+* **F<sup>1</sup>-F<sup>8</sup>**: Value Gap (This increments the **C<sup>1</sup>-C<sup>8</sup>**) (Optional)
 
 ## Examples ##
 

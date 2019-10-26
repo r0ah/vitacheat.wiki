@@ -1,4 +1,4 @@
-Pointer version of the [[MOV]] code-type.
+Pointer version of the [[MOV]] code type.
 
 **Note**: The first line and second line has different values for the same bits.
 
@@ -14,7 +14,7 @@ Pointer version of the [[MOV]] code-type.
       * `0` - 8bit
       * `1` - 16bit
       * `2` - 32bit
-   * **A<sup>3</sup>-A<sup>4</sup>**: [[TIE Level]]
+   * **A<sup>3</sup>-A<sup>4</sup>**: [[Pointer Level]]
    * **B<sup>1</sup>-B<sup>8</sup>**: Valid Memory Address
    * **C<sup>1</sup>-C<sup>8</sup>**: 1<sup>st</sup> Pointer Offset
    * **D<sup>1</sup>-D<sup>8</sup>**: 2<sup>nd</sup> Pointer Offset (Optional)
@@ -24,7 +24,7 @@ Pointer version of the [[MOV]] code-type.
       * `4` - 8bit
       * `5` - 16bit
       * `6` - 32bit
-   * **A<sup>3</sup>-A<sup>4</sup>**: [[TIE Level]]
+   * **A<sup>3</sup>-A<sup>4</sup>**: [[Pointer Level]]
    * **B<sup>1</sup>-B<sup>8</sup>**: Valid Memory Address
    * **C<sup>1</sup>-C<sup>8</sup>**: 1<sup>st</sup> Pointer Offset
    * **D<sup>1</sup>-D<sup>8</sup>**: 2<sup>nd</sup> Pointer Offset (Optional)

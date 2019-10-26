@@ -2,6 +2,7 @@ If FinalCheat add support for in-line note, folder, and remove the 50 limit (so 
 ***	
 * <kbd>[PCSE00905](https://github.com/r0ah/vitacheat/wiki/PCSE00905)</kbd> Adventures of Mana
 * <kbd>[PCSB00397](https://github.com/r0ah/vitacheat/wiki/PCSB00397)</kbd> Angry Birds - Star Wars
+* <kbd>[PCSE00707](https://github.com/r0ah/vitacheat/wiki/PCSE00707)</kbd> Ar nosurge Plus: Ode to an Unborn Star
 * <kbd>[PCSE00231](https://github.com/r0ah/vitacheat/wiki/PCSE00231)</kbd> Atelier Totori Plus: The Adventurer of Arland
 * <kbd>[PCSE00296](https://github.com/r0ah/vitacheat/wiki/PCSE00296)</kbd> Atelier Meruru Plus: The Apprentice of Arland
 * <kbd>[PCSE00466](https://github.com/r0ah/vitacheat/wiki/PCSE00466)</kbd> Atelier Rorona Plus: The Alchemist of Arland

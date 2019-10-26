@@ -1,4 +1,4 @@
-This code-type basically makes all address into relative. For example, the absolute address `0x816652E0` becomes a relative address `0x000652E0` and the _base_ (segX) `0x816` is automatically obtained by VitaCheat. To view the `segX` information, browse the memory then press the <kdb>R-Stick + Up</kdb> button. In the example screenshot below, it has the following info: `seg0:810xxxxx` and `seg1:81Cxxxxx`.
+This code type basically makes all address into relative. For example, the absolute address `0x816652E0` becomes a relative address `0x000652E0` and the _base_ (segX) `0x816` is automatically obtained by VitaCheat. To view the `segX` information, browse the memory then press the <kdb>R-Stick + Up</kdb> button. In the example screenshot below, it has the following info: `seg0:810xxxxx` and `seg1:81Cxxxxx`.
 
 <p align="center"><img width="500" src="https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/Code-Types/B2-Code-Screenshot.png"></p>
 

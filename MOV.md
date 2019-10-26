@@ -1,4 +1,6 @@
-Copy value from a specific static memory address to another static memory address.
+This code type will copy the value from one address to another.
+
+Put the address you want changed into **A<sup>1</sup>-A<sup>8</sup>** and the address that you want to copy from in **B<sup>1</sup>-B<sup>8</sup>**.
 
 ## Format ##
 

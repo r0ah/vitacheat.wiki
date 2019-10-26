@@ -6,6 +6,8 @@
 
 [[Manuals]]
 
+[[TempAR]]
+
 [[How to Use Modifiers]]
 
 [[How to Use Cheat Plugins]]
@@ -14,7 +16,7 @@
 
 [[Formatting]]
 
-[[Code Types]]
+[[Code Types]] _Use TempAR - Vita Edition to generate your codes_
 
 [[Bit]]
 
