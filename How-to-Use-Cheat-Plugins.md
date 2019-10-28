@@ -1,7 +1,7 @@
 ## Installation ##
 
-1. Copy the `.suprx` files to `ur0:tai/` or `ux0:vitacheat/plg/`.
-2. Add the code of the game you wanted cheat to your tai config (`ur0:tai/config.txt`). Refer to the codes below.
+1. Copy the `.suprx` files to `ux0:vitacheat/plg/` or `ux0:vitacheat/plg/`.
+2. Add the code of the game you wanted cheat to your tai config (`ux0:vitacheat/plg/config.txt`). Refer to the codes below.
 3. Go to **Settings** > **HENkaku Settings** > **Reload taiHEN config.txt**.
 4. Play the game.
 
@@ -19,31 +19,31 @@ To open the menu, see the hotkeys for each game below.
 ~~~~
 *PCSF00403
 #EU PSN
-ur0:tai/Killzone.suprx
+ux0:vitacheat/plg/Killzone.suprx
 
 *PCSF00243
 #AU
-ur0:tai/Killzone.suprx
+ux0:vitacheat/plg/Killzone.suprx
 
 *PCSA22022
 #US Card
-ur0:tai/Killzone.suprx
+ux0:vitacheat/plg/Killzone.suprx
 
 *PCSA00107
 #US PSN
-ur0:tai/Killzone.suprx
+ux0:vitacheat/plg/Killzone.suprx
 
 *PCSC00045
 #JP PSN
-ur0:tai/Killzone.suprx
+ux0:vitacheat/plg/Killzone.suprx
 
 *VCJS15007
 #JP Card
-ur0:tai/Killzone.suprx
+ux0:vitacheat/plg/Killzone.suprx
 
 *PCSD00071
 #KO PSN
-ur0:tai/Killzone.suprx
+ux0:vitacheat/plg/Killzone.suprx
 ~~~~
 
 **Regions**:
@@ -70,10 +70,10 @@ Cheat works on all regions<sup>[<a href="http://wololo.net/talk/viewtopic.php?f=
 **Tai Config:**
 ~~~~
 *PCSD00079
-ur0:tai/Soul_Sacrifice_Delta.suprx
+ux0:vitacheat/plg/Soul_Sacrifice_Delta.suprx
 
 *PCSA00152
-ur0:tai/Soul_Sacrifice_Delta.suprx
+ux0:vitacheat/plg/Soul_Sacrifice_Delta.suprx
 ~~~~
 
 **Hotkeys:**
@@ -95,10 +95,10 @@ ur0:tai/Soul_Sacrifice_Delta.suprx
 **Tai Config:**
 ~~~~
 *PCSD00001
-ur0:tai/Uncharted.suprx
+ux0:vitacheat/plg/Uncharted.suprx
 
 *PCSF00001 # PAL version
-ur0:tai/Uncharted.suprx
+ux0:vitacheat/plg/Uncharted.suprx
 ~~~~
 
 **Hotkeys:**
@@ -119,10 +119,10 @@ ur0:tai/Uncharted.suprx
 **Tai Config:**
 ~~~~
 *PCSD00021
-ur0:tai/UNIT13.suprx
+ux0:vitacheat/plg/UNIT13.suprx
 
 *PCSF00034
-ur0:tai/UNIT13.suprx
+ux0:vitacheat/plg/UNIT13.suprx
 ~~~~
 
 **Hotkeys:**
@@ -143,10 +143,10 @@ ur0:tai/UNIT13.suprx
 **Tai Config:**
 ~~~~
 *PCSD00005
-ur0:tai/WipeOut_2048.suprx
+ux0:vitacheat/plg/WipeOut_2048.suprx
 
 *PCSF00007 #PAL
-ur0:tai/WipeOut_2048.suprx
+ux0:vitacheat/plg/WipeOut_2048.suprx
 ~~~~
 
 **Hotkeys:**
@@ -166,10 +166,10 @@ ur0:tai/WipeOut_2048.suprx
 **Tai Config:**
 ~~~~
 *PCSE00880
-ur0:tai/World_of_Final_Fantasy.suprx
+ux0:vitacheat/plg/World_of_Final_Fantasy.suprx
 
 *PCSB00951 #PAL
-ur0:tai/World_of_Final_Fantasy.suprx
+ux0:vitacheat/plg/World_of_Final_Fantasy.suprx
 ~~~~
 
 **Hotkeys:**
