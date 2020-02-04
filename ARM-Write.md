@@ -34,3 +34,11 @@ $A200 81132EA8 EA01D709
 Write `0x75F012BE` to `0x81132EA8` (32bit), default is `on`.
 
 `0x09D701EA` means `b #0x75C24` in ARM (ARM GBD/LLBD).
+
+~~~~
+_V0 Walk Thru Walls
+$A000 810A12A6 00000001
+~~~~
+Writes `0x01` to address `0x810A12A6`, Default is `0x00`. 
+
+When the code is turned off, it is restored to the original value of `0x00`.
