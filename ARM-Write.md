@@ -1,4 +1,4 @@
-Write ARM instructions.
+Write ARM instructions. ARM Write can also be used to store the original value of what is being overwritten, and restored when the code is deactivated.
 
 **Note**: The ARM architecture uses the Little-endian storage format.
 
