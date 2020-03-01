@@ -4,6 +4,8 @@ This code type basically makes all address into relative. For example, the absol
 
 This solves the situation where the _base_ of different version occurs.
 
+> **Note**: The $B2 Code type does not function on Firmware 3.60. You must be using z05 or z06 (preferably) on 3.65 or VitaCheat will crash when used.
+
 ## Format ##
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/Code-Types/B2-Code.png"></p>
