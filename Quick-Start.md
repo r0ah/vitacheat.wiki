@@ -4,14 +4,14 @@
 
 1. Download the latest VitaCheat from the plugin [directory](https://github.com/r0ah/vitacheat/blob/master/plugin/).
 2. Extract the downloaded archive file and copy the contents to your PSVita.
-   * Copy `vitacheat.skprx` to `ur0:vitacheat`
+   * Copy `vitacheat.skprx` to `ur0:tai`
    * Copy `vitacheat.suprx` to `ux0:vitacheat`
    * Copy `font.dat` to `ux0:vitacheat/font`.
 3. Edit your tai `config.txt` and add:
 
 ~~~~
 *KERNEL
-ur0:vitacheat/vitacheat.skprx
+ur0:tai/vitacheat.skprx
 ~~~~
 
 4. Reboot your Vita.
