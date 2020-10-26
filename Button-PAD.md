@@ -39,7 +39,7 @@ $C201 00000001 00000300
 $0200 8xxxxxxx xxxxxxxx
 ~~~~
 
-Pressing the ![psvita-select](https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/PSVita-Buttons/psvita-select.png) will execute the  following `0x01` related lines of code `$0200 8xxxxxxx xxxxxxxx`.
+Pressing the ![psvita-l](https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/PSVita-Buttons/psvita-l.png) + ![psvita-r](https://raw.githubusercontent.com/wiki/r0ah/vitacheat/images/PSVita-Buttons/psvita-r.png) will execute the  following `0x01` related lines of code `$0200 8xxxxxxx xxxxxxxx`.
 
 ### Button Combo ###
 
